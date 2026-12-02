@@ -1,4 +1,4 @@
-![Resonance Null Ø — Backend](https://raw.githubusercontent.com/resonance-null-backend/.github/main/profile/assets/backend.png)
+![Resonance Null Ø — Backend](https://raw.githubusercontent.com/resonance-null-backend/.github/main/profile/assets/backend.png?v=steel)
 
 [English](https://github.com/resonance-null-backend)
 
