@@ -1,6 +1,6 @@
 ![Resonance Null Ø — Backend](https://raw.githubusercontent.com/resonance-null-backend/.github/main/profile/assets/backend.png?v=steel)
 
-[English](https://github.com/resonance-null-backend)
+[English](https://github.com/resonance-null-backend) · [Інженерні аудити](https://github.com/resonance-null-backend/audits)
 
 Це технічний простір [Resonance Null Ø](https://github.com/resonance-null). Тут зібрані робочі копії відкритих проєктів, у яких ми готуємо й перевіряємо зміни перед подачею розробникам оригіналу.
 
