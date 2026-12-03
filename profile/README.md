@@ -1,6 +1,6 @@
 ![Resonance Null Ø — Backend](https://raw.githubusercontent.com/resonance-null-backend/.github/main/profile/assets/backend.png?v=steel)
 
-[Українською](https://github.com/resonance-null-backend/.github/blob/main/profile/README.uk.md)
+[Українською](https://github.com/resonance-null-backend/.github/blob/main/profile/README.uk.md) · [Engineering audits](https://github.com/resonance-null-backend/audits)
 
 This is the engineering workspace for [Resonance Null Ø](https://github.com/resonance-null). It holds our working copies of open-source projects while we prepare and test changes for their maintainers.
 
